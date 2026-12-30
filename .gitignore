@@ -1,0 +1,12 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+data/
+results/
+*.mp4
+*.avi
+*.pt
+*.onnx
+!models/vadclip_v2_person.onnx
+!models/dcsass_posenet.onnx
